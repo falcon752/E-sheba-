@@ -75,20 +75,23 @@ const Hero: React.FC = () => {
         </section>
       </div>
 
-      <div className="bg-[#2563EB] text-white py-3 flex justify-start gap-32 pl-[10%] relative z-0">
-        <div className="text-left">
-          <h2 className="text-5xl font-extrabold">24/7</h2>
-          <p className="text-lg mt-2 opacity-90">Online Support</p>
-        </div>
-        <div className="text-left">
-          <h2 className="text-5xl font-extrabold">100+</h2>
-          <p className="text-lg mt-2 opacity-90">Doctors</p>
-        </div>
-        <div className="text-left">
-          <h2 className="text-5xl font-extrabold">1M+</h2>
-          <p className="text-lg mt-2 opacity-90">Active Patients</p>
-        </div>
-      </div>
+<div className="bg-[#2563EB] w-full py-6">
+  <div className="w-[80%] ml-0 grid grid-cols-3 text-center text-white">
+    <div>
+      <h2 className="text-5xl font-extrabold">24/7</h2>
+      <p className="text-sm mt-2 opacity-90">Online Support</p>
+    </div>
+    <div className="border-l border-white">
+      <h2 className="text-5xl font-extrabold">100+</h2>
+      <p className="text-sm mt-2 opacity-90">Doctors</p>
+    </div>
+    <div className="border-l border-white">
+      <h2 className="text-5xl font-extrabold">1M+</h2>
+      <p className="text-sm mt-2 opacity-90">Active Patients</p>
+    </div>
+  </div>
+</div>
+
     </div>
   );
 };
