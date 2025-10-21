@@ -1,3 +1,4 @@
+import Consulting from "./components/Consulting";
 import Hero from "./components/Hero";
 import Navbar from "./components/NavBar";
 
@@ -6,6 +7,7 @@ function App() {
     <>
       <Navbar />
       <Hero />
+      <Consulting />
     </>
   );
 }
