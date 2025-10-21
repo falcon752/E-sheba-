@@ -29,7 +29,7 @@ const Reviews: React.FC = () => {
     <section className="bg-[#E1EEFF] py-16">
       <div className="w-[80%] mx-auto flex flex-col lg:flex-row gap-12 items-start">
         <div className="lg:w-1/2 pr-8">
-          <h1 className="text-4xl sm:text-5xl leading-tight mb-4 text-gray-900">
+          <h1 className="text-4xl sm:text-5xl leading-tight mb-4 text-gray-900 font-bold">
             What <span className="text-blue-600">Our Member's</span> Saying About Us
           </h1>
           <p className="text-gray-600 mb-8 leading-relaxed">

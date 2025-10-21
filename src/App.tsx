@@ -3,6 +3,7 @@ import FutureHealth from "./components/FutureHealth";
 import Hero from "./components/Hero";
 import Navbar from "./components/NavBar";
 import Reviews from "./components/Reviews";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
       <Consulting />
       <Reviews />
       <FutureHealth />
+      <Footer />
     </>
   );
 }
