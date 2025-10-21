@@ -1,9 +1,12 @@
-
-import Home from './components/Hero';
+import Hero from "./components/Hero";
+import Navbar from "./components/NavBar";
 
 function App() {
   return (
-    <Home />
+    <>
+      <Navbar />
+      <Hero />
+    </>
   );
 }
 

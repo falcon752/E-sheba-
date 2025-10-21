@@ -4,68 +4,52 @@ import drImg from "../assets/images/doctor.png";
 
 const Hero: React.FC = () => {
   return (
-    <div className="bg-[#E1EEFF] min-h-screen flex flex-col justify-between overflow-hidden relative">
-      <div className="w-[80%] mx-auto flex-1 flex flex-col justify-between relative z-10">
-        <nav className="flex items-center justify-between py-6">
-          <h1 className="text-2xl font-bold text-black">
-            E<span className="text-[#2563EB]">-sheba</span>
-          </h1>
-          <ul className="flex-1 flex justify-center gap-10 text-gray-800 font-medium">
-            <li className="text-[#2563EB] border-b-2 border-[#2563EB] pb-1 cursor-pointer">
-              Home
-            </li>
-            <li className="hover:text-[#2563EB] cursor-pointer">About</li>
-            <li className="hover:text-[#2563EB] cursor-pointer">Application</li>
-            <li className="hover:text-[#2563EB] cursor-pointer">History</li>
-          </ul>
-          <div className="flex gap-4">
-            <button className="px-5 py-2 border border-[#2563EB] text-[#2563EB] rounded-full hover:bg-[#2563EB] hover:text-white transition">
-              Log in
-            </button>
-            <button className="px-5 py-2 bg-[#2563EB] text-white rounded-full hover:bg-[#1D4ED8] transition">
-              Sign up
-            </button>
-          </div>
-        </nav>
-
-        <section className="flex justify-between items-start flex-1 relative">
+    <div className="bg-[#E1EEFF] min-h-[80vh] flex flex-col justify-between overflow-hidden relative">
+      <div className="flex-1 flex flex-col justify-between relative z-10">
+        <section className="flex justify-between items-start flex-1 relative w-[80%] mx-auto pt-20">
           <div className="max-w-lg z-10">
-            <h1 className="text-6xl font-extrabold text-gray-900 leading-tight">
+            <h1 className="text-5xl font-extrabold text-gray-900 leading-tight">
               Find & Search Your <br />
               <span className="text-[#2563EB] underline underline-offset-8 decoration-4 decoration-[#2563EB]/50">
                 Favourite
               </span>{" "}
               Doctor
             </h1>
+
             <p className="text-gray-600 mt-6 text-lg">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br />
               Sem velit viverra amet faucibus.
             </p>
-            <div className="bg-white rounded-full mt-10 flex items-center shadow-md p-2 pl-6 pr-2 w-[550px]">
+
+            <div className="bg-white rounded-full mt-8 flex items-center shadow-md p-2 pl-6 pr-2 w-[500px]">
               <div className="flex items-center gap-2 text-gray-600">
                 <User size={18} />
                 <select className="bg-transparent outline-none text-sm text-gray-600">
                   <option>Doctor’s Name</option>
                 </select>
               </div>
+
               <span className="mx-3 text-gray-300">|</span>
+
               <div className="flex items-center gap-2 text-gray-600">
                 <MapPin size={18} />
                 <select className="bg-transparent outline-none text-sm text-gray-600">
                   <option>Location</option>
                 </select>
               </div>
+
               <button className="bg-[#2563EB] text-white p-3 rounded-full ml-auto hover:bg-[#1D4ED8] transition">
                 <Search size={20} />
               </button>
             </div>
           </div>
 
-          <div className="absolute right-[-30px] top-[90px] w-[38%] flex justify-end items-end">
+          <div className="absolute right-[-30px] top-[90px] w-[38%] flex justify-end items-end relative">
+            <div className="absolute top-[120px] -right-40 w-[700px] h-[700px] bg-[#A5CCFF] rounded-full z-0" />
             <img
               src={drImg}
               alt="Doctor"
-              className="w-full h-auto object-contain scale-[1.3]"
+              className="relative z-10 w-full h-auto object-contain scale-[1.3]"
             />
           </div>
         </section>
