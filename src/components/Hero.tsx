@@ -4,14 +4,29 @@ import drImg from "../assets/images/doctor.png";
 
 const Hero: React.FC = () => {
   return (
-    <div className="bg-[#E1EEFF] min-h-[80vh] flex flex-col justify-between overflow-hidden relative">
+    <div className="bg-[#E1EEFF] min-h-screen flex flex-col justify-between overflow-hidden relative">
+      <div className="absolute -bottom-60 right-[-5px] w-[800px] h-[800px] bg-[#A5CCFF] rounded-full z-0" />
+
+      {/* Main content */}
       <div className="flex-1 flex flex-col justify-between relative z-10">
-        <section className="flex justify-between items-start flex-1 relative w-[80%] mx-auto pt-20">
+        <section className="flex justify-between items-start flex-1 relative w-[80%] mx-auto pt-40">
           <div className="max-w-lg z-10">
-            <h1 className="text-5xl font-extrabold text-gray-900 leading-tight">
-              Find & Search Your <br />
-              <span className="text-[#2563EB] underline underline-offset-8 decoration-4 decoration-[#2563EB]/50">
+            <h1 className="text-6xl font-extrabold text-gray-900 leading-tight w-[700px] relative inline-block">
+              Find & Search Your{" "}
+              <span className="relative text-[#2563EB]">
                 Favourite
+                <svg
+                  className="absolute -bottom-1 left-0 w-full h-4"
+                  viewBox="0 0 100 20"
+                  preserveAspectRatio="none"
+                >
+                  <path
+                    d="M0,15 C25,5 75,5 100,15"
+                    stroke="#2563EB"
+                    strokeWidth="4"
+                    fill="transparent"
+                  />
+                </svg>
               </span>{" "}
               Doctor
             </h1>
@@ -21,7 +36,8 @@ const Hero: React.FC = () => {
               Sem velit viverra amet faucibus.
             </p>
 
-            <div className="bg-white rounded-full mt-8 flex items-center shadow-md p-2 pl-6 pr-2 w-[500px]">
+            {/* Search bar */}
+            <div className="bg-white rounded-full mt-8 flex items-center shadow-md p-2 pl-6 pr-2 w-full max-w-[700px]">
               <div className="flex items-center gap-2 text-gray-600">
                 <User size={18} />
                 <select className="bg-transparent outline-none text-sm text-gray-600">
@@ -43,19 +59,11 @@ const Hero: React.FC = () => {
               </button>
             </div>
           </div>
-
-          <div className="absolute right-[-30px] top-[90px] w-[38%] flex justify-end items-end relative">
-            <div className="absolute top-[120px] -right-40 w-[700px] h-[700px] bg-[#A5CCFF] rounded-full z-0" />
-            <img
-              src={drImg}
-              alt="Doctor"
-              className="relative z-10 w-full h-auto object-contain scale-[1.3]"
-            />
-          </div>
         </section>
       </div>
 
-      <div className="bg-[#2563EB] w-full py-2">
+      {/* Bottom stats section */}
+      <div className="bg-[#2563EB] w-full py-2 relative z-10">
         <div className="w-[80%] ml-0 grid grid-cols-4 text-center text-white">
           <div>
             <h2 className="text-6xl font-extrabold">24/7</h2>
@@ -70,6 +78,15 @@ const Hero: React.FC = () => {
             <p className="text-lg mt-2 opacity-90">Active Patients</p>
           </div>
         </div>
+      </div>
+
+      {/* Doctor image */}
+      <div className="absolute right-[140px] top-[100px] w-[38%] z-20">
+        <img
+          src={drImg}
+          alt="Doctor"
+          className="w-full h-auto object-contain scale-[1.0]"
+        />
       </div>
     </div>
   );
