@@ -79,8 +79,18 @@ const Hero: React.FC = () => {
       </div>
 
       {/* Doctor image */}
-      <div className="absolute right-[140px] top-[100px] w-[38%] z-20">
-        <img src={drImg} alt="Doctor" className="w-full h-auto object-contain scale-[1.0]" />
+      <div
+        className="
+          absolute right-[140px] top-[100px] w-[38%] min-w-[350px] z-20
+          max-[1200px]:right-0 max-[1200px]:bottom-0 max-[1200px]:top-auto max-[1200px]:w-[60%]
+          max-[639px]:w-[70%]
+        "
+      >
+        <img
+          src={drImg}
+          alt='Doctor'
+          className='w-full h-auto object-contain'
+        />
       </div>
     </div>
   );
