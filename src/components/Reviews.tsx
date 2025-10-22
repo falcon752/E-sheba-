@@ -17,53 +17,53 @@ const memberAvatars = [
 ];
 
 const FullStar: React.FC = () => (
-    <Star 
-        className="w-5 h-5 fill-yellow-500 text-yellow-500" 
-        aria-hidden="true" 
-        strokeWidth={0}
-    />
+  <Star
+    className="w-5 h-5 fill-yellow-500 text-yellow-500"
+    aria-hidden="true"
+    strokeWidth={0}
+  />
 );
 
 const Reviews: React.FC = () => {
   return (
-    <section className="bg-[#E1EEFF] py-16">
-      <div className="w-[80%] mx-auto flex flex-col lg:flex-row gap-12 items-start">
-        <div className="lg:w-1/2 pr-8">
-          <h1 className="text-4xl sm:text-5xl leading-tight mb-4 text-gray-900 font-bold">
+    <section className="bg-[#E1EEFF] py-16 max-[545px]:py-10">
+      <div className="w-[80%] mx-auto flex flex-col lg:flex-row gap-12 items-start max-[545px]:gap-6">
+        <div className="lg:w-1/2 pr-8 max-[545px]:pr-0">
+          <h1 className="text-4xl sm:text-5xl leading-tight mb-4 text-gray-900 font-bold max-[545px]:text-xl">
             What <span className="text-blue-600">Our Member's</span> Saying About Us
           </h1>
-          <p className="text-gray-600 mb-8 leading-relaxed">
+          <p className="text-gray-600 mb-8 leading-relaxed max-[545px]:text-sm">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.
           </p>
 
-          <div className="flex items-center space-x-4">
+          <div className="flex items-center space-x-4 max-[545px]:space-x-2">
             <div className="flex -space-x-2 overflow-hidden">
               {memberAvatars.map((member) => (
                 <img
                   key={member.id}
-                  className="inline-block h-10 w-10 rounded-full ring-2 ring-white object-cover"
+                  className="inline-block h-10 w-10 max-[545px]:h-6 max-[545px]:w-6 rounded-full ring-2 ring-white object-cover"
                   src={member.src}
                   alt={member.alt}
                 />
               ))}
             </div>
-            <p className="text-lg text-gray-900">
+            <p className="text-lg text-gray-900 max-[545px]:text-xs">
               100+ Reviews
             </p>
           </div>
         </div>
 
-        <div className="lg:w-1/2 p-8 bg-white rounded-xl border border-gray-300">
-          <div className="flex justify-between items-center mb-4">
+        <div className="lg:w-1/2 p-8 bg-white rounded-xl border border-gray-300 max-[545px]:p-4">
+          <div className="flex justify-between items-center mb-4 max-[545px]:mb-2">
             <div className="flex items-center">
               <img
                 src={member1}
                 alt="Jane Cooper"
-                className="w-12 h-12 rounded-full object-cover mr-3"
+                className="w-12 h-12 max-[545px]:w-8 max-[545px]:h-8 rounded-full object-cover mr-3"
               />
               <div>
-                <p className="text-gray-900">Jane Cooper</p>
-                <p className="text-sm text-gray-500">12/4/17</p>
+                <p className="text-gray-900 max-[545px]:text-sm">Jane Cooper</p>
+                <p className="text-sm text-gray-500 max-[545px]:text-[10px]">12/4/17</p>
               </div>
             </div>
             <div className="flex space-x-1">
@@ -73,7 +73,7 @@ const Reviews: React.FC = () => {
             </div>
           </div>
 
-          <p className="text-gray-700 leading-relaxed">
+          <p className="text-gray-700 leading-relaxed max-[545px]:text-xs">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.
           </p>
         </div>
