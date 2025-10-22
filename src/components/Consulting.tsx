@@ -1,12 +1,12 @@
 import React from "react";
 import {
   Check,
-  Activity,
   Brain,
-  HeartPulse,
   BriefcaseMedical,
 } from "lucide-react";
 import surgeonImg from "../assets/images/surgeon.jpg";
+import Icon from '@mdi/react';
+import { mdiVirus, mdiLungs } from '@mdi/js';
 
 interface Card {
   icon: React.ReactNode;
@@ -16,25 +16,25 @@ interface Card {
 
 const cards: Card[] = [
   {
-    icon: <Activity size={28} />,
+    icon: <Icon path={mdiVirus} size={1.5} />,
     title: "Covid-19 Test",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.",
   },
   {
-    icon: <HeartPulse size={28} />,
+    icon: <Icon path={mdiLungs} size={1.5} />,
     title: "Heart Lungs",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.",
   },
   {
-    icon: <BriefcaseMedical size={28} />,
+    icon: <BriefcaseMedical size={40} />,
     title: "Suppliment",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.",
   },
   {
-    icon: <Brain size={28} />,
+    icon: <Brain size={40} />,
     title: "Mental Health",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.",
@@ -55,7 +55,7 @@ const Consulting: React.FC = () => {
               className="group border border-gray-200 rounded-xl p-6 transition hover:bg-[#2563EB] hover:border-[#2563EB] hover:shadow-md"
             >
               <div className="flex flex-col items-start space-y-4">
-                <div className="bg-[#E1EEFF] text-[#2563EB] p-3 rounded-full transition group-hover:bg-white/20 group-hover:text-white">
+                <div className="bg-[#E6F5FC] text-[#2563EB] p-5 rounded-full transition group-hover:bg-white/20 group-hover:text-white">
                   {card.icon}
                 </div>
                 <h3 className="text-lg font-bold transition group-hover:text-white">
