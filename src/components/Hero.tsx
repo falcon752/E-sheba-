@@ -36,62 +36,63 @@ const Hero: React.FC = () => {
             </p>
 
             {/* Search bar */}
-            <div className="flex justify-center mt-8">
-              <div className="bg-white rounded-full flex items-center shadow-md p-2 pl-6 pr-2 w-full max-w-full sm:max-w-[700px]">
-                <div className="flex items-center gap-2 text-gray-600">
-                  <User size={18} />
-                  <select className="bg-transparent outline-none text-sm text-gray-600">
-                    <option>Doctor’s Name</option>
-                  </select>
-                </div>
-                <span className="mx-3 text-gray-300">|</span>
-                <div className="flex items-center gap-2 text-gray-600">
-                  <MapPin size={18} />
-                  <select className="bg-transparent outline-none text-sm text-gray-600">
-                    <option>Location</option>
-                  </select>
-                </div>
-                <button className="bg-[#2563EB] text-white p-3 rounded-full ml-auto hover:bg-[#1D4ED8] transition">
-                  <Search size={20} />
-                </button>
-              </div>
-            </div>
+{/* Search bar */}
+<div className="flex justify-center mt-8">
+  <div className="bg-white rounded-full flex items-center shadow-md p-2 pl-6 pr-2 w-full max-w-full sm:max-w-[700px] 
+                  max-[415px]:p-1 max-[415px]:pl-3 max-[415px]:pr-1">
+    <div className="flex items-center gap-2 text-gray-600 max-[415px]:gap-1">
+      <User size={18} className="max-[415px]:w-4 max-[415px]:h-4" />
+      <select className="bg-transparent outline-none text-sm text-gray-600 max-[415px]:text-[10px]">
+        <option>Doctor’s Name</option>
+      </select>
+    </div>
+    <span className="mx-3 text-gray-300 max-[415px]:mx-1">|</span>
+    <div className="flex items-center gap-2 text-gray-600 max-[415px]:gap-1">
+      <MapPin size={18} className="max-[415px]:w-4 max-[415px]:h-4" />
+      <select className="bg-transparent outline-none text-sm text-gray-600 max-[415px]:text-[10px]">
+        <option>Location</option>
+      </select>
+    </div>
+    <button className="bg-[#2563EB] text-white p-3 rounded-full ml-auto hover:bg-[#1D4ED8] transition
+                       max-[415px]:p-2 max-[415px]:rounded-full">
+      <Search size={20} className="max-[415px]:w-4 max-[415px]:h-4" />
+    </button>
+  </div>
+</div>
+
           </div>
         </section>
       </div>
 
       {/* Bottom stats section */}
-<div className="bg-[#2563EB] w-full py-2 relative z-10 max-[1200px]:z-30">
-  <div className="w-[80%] ml-0 grid grid-cols-4 text-center text-white 
-                  max-[1200px]:mx-auto max-[1200px]:grid-cols-4 max-[1200px]:justify-items-center">
-    <div>
-      <h2 className="text-6xl max-[1200px]:text-2xl font-extrabold">
-        24/7
-      </h2>
-      <p className="text-lg max-[1200px]:text-xs mt-2 opacity-90">
-        Online Support
-      </p>
-    </div>
-    <div className="border-l border-white pl-2 max-[1200px]:pl-1">
-      <h2 className="text-6xl max-[1200px]:text-2xl font-extrabold">
-        100+
-      </h2>
-      <p className="text-lg max-[1200px]:text-xs mt-2 opacity-90">
-        Doctors
-      </p>
-    </div>
-    <div className="border-l border-white pl-2 max-[1200px]:pl-1">
-      <h2 className="text-6xl max-[1200px]:text-2xl font-extrabold">
-        1M+
-      </h2>
-      <p className="text-lg max-[1200px]:text-xs mt-2 opacity-90">
-        Active Patients
-      </p>
-    </div>
-  </div>
-</div>
-
-
+      <div className="bg-[#2563EB] w-full py-2 relative z-10 max-[1200px]:z-30">
+        <div className="w-[80%] grid grid-cols-4 text-center text-white max-[1200px]:ml-[24%] max-[1200px]:w-[70%]">
+          <div>
+            <h2 className="text-6xl max-[1200px]:text-2xl max-[545px]:text-xl font-extrabold">
+              24/7
+            </h2>
+            <p className="text-lg max-[1200px]:text-xs max-[545px]:text-[10px] mt-2 opacity-90">
+              Online Support
+            </p>
+          </div>
+          <div className="border-l border-white pl-2 max-[1200px]:pl-1">
+            <h2 className="text-6xl max-[1200px]:text-2xl max-[545px]:text-xl font-extrabold">
+              100+
+            </h2>
+            <p className="text-lg max-[1200px]:text-xs max-[545px]:text-[10px] mt-2 opacity-90">
+              Doctors
+            </p>
+          </div>
+          <div className="border-l border-white pl-2 max-[1200px]:pl-1">
+            <h2 className="text-6xl max-[1200px]:text-2xl max-[545px]:text-xl font-extrabold">
+              1M+
+            </h2>
+            <p className="text-lg max-[1200px]:text-xs max-[545px]:text-[10px] mt-2 opacity-90">
+              Active Patients
+            </p>
+          </div>
+        </div>
+      </div>
 
       {/* Doctor image */}
       <div
