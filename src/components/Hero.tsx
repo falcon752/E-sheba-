@@ -11,10 +11,10 @@ const Hero: React.FC = () => {
       <div className="flex-1 flex flex-col justify-between relative z-10">
         <section className="flex justify-between items-start flex-1 relative w-[80%] mx-auto pt-40">
           <div className="max-w-lg z-10">
-            <h1 className="text-6xl font-extrabold text-gray-900 leading-tight w-[700px] relative inline-block">
-              Find & Search Your{" "}
+            <h1 className="text-6xl font-extrabold text-gray-900 leading-tight max-w-full sm:max-w-[700px] relative inline-block">
+              <span className="sm:whitespace-nowrap">Find & Search Your</span>{" "}
               <span className="relative text-[#2563EB]">
-                Favourite
+                Favourite{" "}
                 <svg
                   className="absolute -bottom-1 left-0 w-full h-4"
                   viewBox="0 0 100 20"
@@ -30,33 +30,31 @@ const Hero: React.FC = () => {
               </span>{" "}
               Doctor
             </h1>
-
-            <p className="text-gray-600 mt-6 text-lg">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br />
-              Sem velit viverra amet faucibus.
+            <p className="text-gray-600 mt-6 text-base sm:text-lg max-w-full">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br /> Sem
+              velit viverra amet faucibus.
             </p>
 
             {/* Search bar */}
-            <div className="bg-white rounded-full mt-8 flex items-center shadow-md p-2 pl-6 pr-2 w-full max-w-[700px]">
-              <div className="flex items-center gap-2 text-gray-600">
-                <User size={18} />
-                <select className="bg-transparent outline-none text-sm text-gray-600">
-                  <option>Doctor’s Name</option>
-                </select>
+            <div className="flex justify-center mt-8">
+              <div className="bg-white rounded-full flex items-center shadow-md p-2 pl-6 pr-2 w-full max-w-full sm:max-w-[700px]">
+                <div className="flex items-center gap-2 text-gray-600">
+                  <User size={18} />
+                  <select className="bg-transparent outline-none text-sm text-gray-600">
+                    <option>Doctor’s Name</option>
+                  </select>
+                </div>
+                <span className="mx-3 text-gray-300">|</span>
+                <div className="flex items-center gap-2 text-gray-600">
+                  <MapPin size={18} />
+                  <select className="bg-transparent outline-none text-sm text-gray-600">
+                    <option>Location</option>
+                  </select>
+                </div>
+                <button className="bg-[#2563EB] text-white p-3 rounded-full ml-auto hover:bg-[#1D4ED8] transition">
+                  <Search size={20} />
+                </button>
               </div>
-
-              <span className="mx-3 text-gray-300">|</span>
-
-              <div className="flex items-center gap-2 text-gray-600">
-                <MapPin size={18} />
-                <select className="bg-transparent outline-none text-sm text-gray-600">
-                  <option>Location</option>
-                </select>
-              </div>
-
-              <button className="bg-[#2563EB] text-white p-3 rounded-full ml-auto hover:bg-[#1D4ED8] transition">
-                <Search size={20} />
-              </button>
             </div>
           </div>
         </section>
@@ -82,11 +80,7 @@ const Hero: React.FC = () => {
 
       {/* Doctor image */}
       <div className="absolute right-[140px] top-[100px] w-[38%] z-20">
-        <img
-          src={drImg}
-          alt="Doctor"
-          className="w-full h-auto object-contain scale-[1.0]"
-        />
+        <img src={drImg} alt="Doctor" className="w-full h-auto object-contain scale-[1.0]" />
       </div>
     </div>
   );
