@@ -36,30 +36,39 @@ const Hero: React.FC = () => {
             </p>
 
             {/* Search bar */}
-{/* Search bar */}
-<div className="flex justify-center mt-8">
-  <div className="bg-white rounded-full flex items-center shadow-md p-2 pl-6 pr-2 w-full max-w-full sm:max-w-[700px] 
-                  max-[415px]:p-1 max-[415px]:pl-3 max-[415px]:pr-1">
-    <div className="flex items-center gap-2 text-gray-600 max-[415px]:gap-1">
-      <User size={18} className="max-[415px]:w-4 max-[415px]:h-4" />
-      <select className="bg-transparent outline-none text-sm text-gray-600 max-[415px]:text-[10px]">
-        <option>Doctor’s Name</option>
-      </select>
-    </div>
-    <span className="mx-3 text-gray-300 max-[415px]:mx-1">|</span>
-    <div className="flex items-center gap-2 text-gray-600 max-[415px]:gap-1">
-      <MapPin size={18} className="max-[415px]:w-4 max-[415px]:h-4" />
-      <select className="bg-transparent outline-none text-sm text-gray-600 max-[415px]:text-[10px]">
-        <option>Location</option>
-      </select>
-    </div>
-    <button className="bg-[#2563EB] text-white p-3 rounded-full ml-auto hover:bg-[#1D4ED8] transition
-                       max-[415px]:p-2 max-[415px]:rounded-full">
-      <Search size={20} className="max-[415px]:w-4 max-[415px]:h-4" />
-    </button>
-  </div>
-</div>
-
+            {/* Search bar */}
+            <div className="flex justify-center mt-8">
+              <div
+                className="bg-white rounded-full flex items-center shadow-md p-2 pl-6 pr-2 w-full max-w-full sm:max-w-[700px] 
+                  max-[415px]:p-1 max-[415px]:pl-3 max-[415px]:pr-1"
+              >
+                <div className="flex items-center gap-2 text-gray-600 max-[415px]:gap-1">
+                  <User size={18} className="max-[415px]:w-4 max-[415px]:h-4" />
+                  <select className="bg-transparent outline-none text-sm text-gray-600 max-[415px]:text-[10px]">
+                    <option>Doctor’s Name</option>
+                  </select>
+                </div>
+                <span className="mx-3 text-gray-300 max-[415px]:mx-1">|</span>
+                <div className="flex items-center gap-2 text-gray-600 max-[415px]:gap-1">
+                  <MapPin
+                    size={18}
+                    className="max-[415px]:w-4 max-[415px]:h-4"
+                  />
+                  <select className="bg-transparent outline-none text-sm text-gray-600 max-[415px]:text-[10px]">
+                    <option>Location</option>
+                  </select>
+                </div>
+                <button
+                  className="bg-[#2563EB] text-white p-3 rounded-full ml-auto hover:bg-[#1D4ED8] transition
+                       max-[415px]:p-2 max-[415px]:rounded-full"
+                >
+                  <Search
+                    size={20}
+                    className="max-[415px]:w-4 max-[415px]:h-4"
+                  />
+                </button>
+              </div>
+            </div>
           </div>
         </section>
       </div>
